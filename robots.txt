@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://douglas-w-bryan.github.io/sitemap.xml
