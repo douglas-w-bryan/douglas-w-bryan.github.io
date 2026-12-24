@@ -51,7 +51,8 @@
     "image": "https://douglas-w-bryan.github.io/douglas-bryan-portrait.png",
     "sameAs": [
       "https://github.com/douglas-w-bryan",
-      "https://www.linkedin.com/in/douglas-isse/"
+      "https://www.linkedin.com/in/douglas-isse/",
+      "https://medium.com/@douglas.w.bryan"
     ],
     "homeLocation": {
       "@type": "Place",
@@ -133,6 +134,16 @@
     .tile {background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.4rem 1.5rem;box-shadow:0 2px 8px #132b4010}
     .tile .tag {display:inline-block;margin:0 0 .65rem;color:#235f80;font-size:.76rem;letter-spacing:.075em;text-transform:uppercase;font-weight:750}
     .tile p {color:var(--muted);margin:.7rem 0 0;line-height:1.6}
+    .publication {display:grid;grid-template-columns:minmax(170px,230px) minmax(0,1fr);gap:clamp(1.25rem,4vw,2.5rem);align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(1.15rem,3vw,1.65rem);box-shadow:0 2px 8px #132b4010}
+    .publication figure {margin:0}
+    .publication img {display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+    .publication figcaption {font-size:.77rem;line-height:1.4;color:var(--muted);margin-top:.55rem}
+    .publication h3 {font-size:clamp(1.3rem,2.6vw,1.75rem)}
+    .publication .period {margin:0 0 .6rem}
+    .publication .description {margin:.75rem 0 1.15rem;color:var(--muted)}
+    .publication .cta {background:var(--navy);color:white}
+    .publication .cta:hover {background:var(--blue)}
+    @media(max-width:690px){.publication{grid-template-columns:1fr}.publication figure{max-width:230px}}
     .footer {padding-block:1.55rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
     .footer p{margin:0}
     .footer a {font-weight:650}
@@ -146,7 +157,7 @@
     <div class="wrap header">
       <a class="brand" href="#home"><span class="mark" aria-hidden="true">DB</span> Douglas Bryan</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#career">Career</a><a href="#education">Education</a><a href="#military">Military</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a>
+        <a href="#about">About</a><a href="#career">Career</a><a href="#education">Education</a><a href="#military">Military</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#articles">Articles</a>
       </nav>
     </div>
   </header>
@@ -163,6 +174,7 @@
           <div class="social-links" aria-label="Professional profiles">
             <a href="https://github.com/douglas-w-bryan" rel="me">GitHub</a>
             <a href="https://www.linkedin.com/in/douglas-isse/" rel="me">LinkedIn</a>
+            <a href="https://medium.com/@douglas.w.bryan" rel="me">Medium</a>
           </div>
         </div>
         <aside class="profile" aria-label="Professional focus">
@@ -245,6 +257,23 @@
           <article class="tile"><h3>Technical documentation</h3><p>Methods for consolidating structured knowledge, improving document quality, and maintaining consistent terminology.</p></article>
           <article class="tile"><h3>AI-assisted productivity</h3><p>Practical experiments in using AI for research, drafting, and task automation while preserving human oversight.</p></article>
         </div>
+      </div>
+    </section>
+    <section id="articles" aria-labelledby="articles-title">
+      <div class="wrap">
+        <h2 id="articles-title">Articles &amp; Publications</h2>
+        <article class="publication">
+          <figure>
+            <img src="douglas-bryan-graduation-portrait.png" width="1086" height="1448" loading="lazy" alt="Illustrative portrait of Douglas Wayne Bryan wearing a blue graduation gown and gold stole">
+            <figcaption>AI-assisted graduation portrait based on photographs from around 2018.</figcaption>
+          </figure>
+          <div>
+            <p class="period"><time datetime="2026-12-24">December 24, 2026</time> · Medium</p>
+            <h3>Going Back to College at 50 Changed My Career</h3>
+            <p class="description">I share how returning to Indiana State University after more than two decades of military service opened new professional opportunities and gave me fresh perspectives on work and lifelong learning.</p>
+            <a class="cta" href="https://medium.com/@douglas.w.bryan/going-back-to-college-at-50-changed-my-career-8fb18a3e9f4c">Read article on Medium <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
     <section id="perspective" aria-labelledby="perspective-title">
