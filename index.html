@@ -135,6 +135,7 @@
     .tile .tag {display:inline-block;margin:0 0 .65rem;color:#235f80;font-size:.76rem;letter-spacing:.075em;text-transform:uppercase;font-weight:750}
     .tile p {color:var(--muted);margin:.7rem 0 0;line-height:1.6}
     .publication {display:grid;grid-template-columns:minmax(170px,230px) minmax(0,1fr);gap:clamp(1.25rem,4vw,2.5rem);align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(1.15rem,3vw,1.65rem);box-shadow:0 2px 8px #132b4010}
+    .publication + .publication {margin-top:1.2rem}
     .publication figure {margin:0}
     .publication img {display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
     .publication figcaption {font-size:.77rem;line-height:1.4;color:var(--muted);margin-top:.55rem}
@@ -262,6 +263,18 @@
     <section id="articles" aria-labelledby="articles-title">
       <div class="wrap">
         <h2 id="articles-title">Articles &amp; Publications</h2>
+        <article class="publication">
+          <figure>
+            <img src="douglas-bryan-automation-architect.png" width="1672" height="941" loading="lazy" alt="AI-generated illustration of Doug Bryan at a workstation with stacks of paperwork and an automation complete message">
+            <figcaption>The Automation Architect — AI-generated illustration.</figcaption>
+          </figure>
+          <div>
+            <p class="period"><time datetime="2026-12-24">December 24, 2026</time> · Medium</p>
+            <h3>Why I Automate Everything</h3>
+            <p class="description">I reflect on my journey from DOS batch files to PowerShell and artificial intelligence, including lessons learned about testing, reliable automation, and human oversight.</p>
+            <a class="cta" href="https://medium.com/@douglas.w.bryan/why-i-automate-everything-65cbaf678a1d">Read article on Medium <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
         <article class="publication">
           <figure>
             <img src="douglas-bryan-graduation-portrait.png" width="1086" height="1448" loading="lazy" alt="Illustrative portrait of Douglas Wayne Bryan wearing a blue graduation gown and gold stole">
